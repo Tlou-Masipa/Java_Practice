@@ -21,5 +21,5 @@ An interactive form dialog that collects a user's name, area code, and phone num
    ```
 3. Run the application:
    ```bash
-   java HelloNameDialog
+   java UserInfoDialog
    ```
